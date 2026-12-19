@@ -1,0 +1,52 @@
+{
+  "team": {
+    "name": "CSS DevOps",
+    "product": "Azure DevOps",
+    "sub_areas": ["Pipelines", "Repos", "Boards", "Artifacts", "Test Plans", "AdminOps"],
+    "manager": "your-manager@microsoft.com",
+    "manager_name": "Your Manager Name"
+  },
+  "channels": {
+    "triage_default": {
+      "team_name": "CSS DevOps",
+      "channel_name": "Pipelines-AMER",
+      "team_id": "",
+      "channel_id": ""
+    },
+    "management_reporting": {
+      "team_name": "",
+      "channel_name": "",
+      "team_id": "",
+      "channel_id": ""
+    }
+  },
+  "wiki": {
+    "path": "/mnt/user-config/data/ingested-content.json",
+    "description": "Ingested wiki content for triage lookups"
+  },
+  "sharepoint": {
+    "wiki_site": "Microsoft Support Wiki Community",
+    "wiki_site_id": "",
+    "wiki_drive_id": "",
+    "upload_path_pattern": "Wiki-Drafts/{Product-Area}/{Article-Name}.md"
+  },
+  "service_health": {
+    "urls": [
+      "https://status.dev.azure.com",
+      "https://azure.status.microsoft"
+    ],
+    "product_keywords": ["Azure DevOps", "Pipelines"]
+  },
+  "defaults": {
+    "post_to_teams": true,
+    "auto_generate_docs": true,
+    "auto_upload_to_sharepoint": true,
+    "triage_confidence_threshold": "medium"
+  },
+  "contacts": {
+    "manager": "your-manager@microsoft.com",
+    "escalation_aliases": []
+  },
+  "updated_at": "",
+  "updated_by": ""
+}

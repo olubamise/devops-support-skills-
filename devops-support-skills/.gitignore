@@ -1,0 +1,24 @@
+# Team config (contains channel IDs, SharePoint site IDs — personal to each engineer)
+data/team-config.json
+
+# Wiki knowledge base (large file, managed separately)
+data/ingested-content.json
+
+# Triage session history (personal case data)
+data/triage-sessions.json
+
+# Customer data and case files
+input/
+output/
+working/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
